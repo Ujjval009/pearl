@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FBF7F4" />
+    <!--head-->
+    <link rel="icon" type="image/webp" href="/media/00-logo-dark.webp" />
+    <link rel="preload" as="image" href="/media/01-hero-curtain-start.webp" fetchpriority="high" />
+    <script>
+      // Hidden-until-revealed styles only apply when motion is allowed and JS runs.
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('motion')
+        setTimeout(function () { if (!window.__pearlMotion) document.documentElement.classList.remove('motion') }, 3000)
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+/* Colours sampled from their posts. Use only these. */
+@theme {
+  --color-*: initial;
+  --color-paper:    #FBF7F4; /* page background */
+  --color-cream:    #F1E9E1; /* invitation card, alternate sections */
+  --color-blush:    #EACCC0; /* soft fields */
+  --color-envelope: #EAC1C0; /* envelope only */
+  --color-seal:     #E2A8AB; /* wax seal only */
+  --color-clay:     #C39E83; /* hairlines, crest, decoration only */
+  --color-rose:     #8F4F45; /* links, small emphasis */
+  --color-mocha:    #7A5C4A; /* secondary text */
+  --color-cocoa:    #463225; /* main text, primary button, footer */
+  --color-glow:     #FFD9A0; /* mirror rim light only */
+  /* Pinks sampled from their Pilates balls, mats and night light */
+  --color-petal:    #F6DFE2; /* light pink fields */
+  --color-pink:     #EFC3CB; /* invitation field, pink rim light */
+  --color-berry:    #A8365A; /* dark pink: links, emphasis, script. 5.9 on paper */
+  --color-wine:     #6E1E35; /* deep red: primary buttons, visit, footer. 10.4 on paper */
+
+  --font-display: "Libre Caslon Display", "Times New Roman", serif;
+  --font-script:  "Pinyon Script", cursive;
+  --font-body:    "Figtree Variable", system-ui, sans-serif;
+
+  --text-hero: clamp(2.9rem, 7vw, 6.5rem);
+  --text-section: clamp(2.1rem, 4.2vw, 3.75rem);
+  --text-menu: clamp(1.6rem, 2.8vw, 2.5rem);
+  --text-script: clamp(2.2rem, 4vw, 3.5rem);
+  --text-body: 1.0625rem;
+  --text-small: 0.9rem;
+
+  --ease-curtain: cubic-bezier(0.65, 0, 0.2, 1);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --side: clamp(1.25rem, 5vw, 5rem);
+  --pad: clamp(5rem, 11vw, 10rem);
+  --gap: clamp(1rem, 2vw, 2rem);
+}
